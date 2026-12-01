@@ -1,0 +1,28 @@
+# Environment variables & API keys (NEVER commit)
+.env
+
+# Personal user profile, roadmaps & private notes
+user_profile.md
+agency_roadmap.md
+
+# Local conversation history, vector memory & knowledge vault
+conversations/
+jarvis_memory/
+my_knowledge/
+
+# Local personal shortcut scripts
+monk.cmd
+monk-mode.cmd
+
+# Python virtual environment & cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE & OS files
+.vscode/
+.DS_Store
+Thumbs.db
